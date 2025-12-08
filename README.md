@@ -86,11 +86,14 @@ It provides recruiters and hiring managers with a clear overview of my manual QA
 
 ## 👋 About Me
 
-I am an aspiring **QA Engineer / SDET** with hands-on experience in both manual and automated testing.  
+I am an aspiring **QA Engineer ** with hands-on experience in both manual and automated testing.  
 I am completing:
-
-- **Software Quality Assurance Certification** — MTECH (Dec 2025)  
 - **B.S. Computer Science** — Southern New Hampshire University (March 2026)
+- **Software Quality Assurance Certification** — MTECH (Dec 2025)
+- **Foundation Certification** - GitHub Microsoft(Dec 2025)
+- **GitHub Copilot Certification** - GitHub Microsoft(Dec 2025)
+- ** Certified Cloud Practitioner** AWS (Dec 2025)
+- ** Certified AI Practioner** AWS (Dec 2025
 
 My strengths include breaking things intentionally, documenting clearly, and advocating for higher-quality user experiences.
 
