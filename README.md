@@ -48,10 +48,7 @@ The Wiki includes:
 
 | Section | Description |
 |--------|-------------|
-| **Test Strategy** | High-level testing approach, scope, risks, and methodology |
-| **Test Plan** | Test objectives, timelines, tools, environments, and entry/exit criteria |
 | **Test Cases** | Organized test cases with steps, expected results, and coverage |
-| **Bug Reports** | UI bugs, functional defects, and validation of severity/priority |
 | **Templates** | Reusable QA templates (test case, bug report, acceptance criteria) |
 | **Defect Log** | Documented issues found during testing exercises |
 
@@ -92,8 +89,8 @@ I am completing:
 - **Software Quality Assurance Certification** — MTECH (Dec 2025)
 - **Foundation Certification** - GitHub Microsoft(Dec 2025)
 - **GitHub Copilot Certification** - GitHub Microsoft(Dec 2025)
-- ** Certified Cloud Practitioner** AWS (Dec 2025)
-- ** Certified AI Practioner** AWS (Dec 2025
+- **Certified Cloud Practitioner** - AWS (Dec 2025)
+- **Certified AI Practioner** - AWS (Dec 2025)
 
 My strengths include breaking things intentionally, documenting clearly, and advocating for higher-quality user experiences.
 
