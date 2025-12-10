@@ -12,11 +12,6 @@ Because this project focuses on **QA process mastery rather than automation code
 
 This repo highlights my ability to plan, design, and execute QA processes used in real-world software testing, including:
 
-### ✔ Test Planning  
-- Test Strategy  
-- Test Plan  
-- Scope & Objectives  
-- Risks & Assumptions  
 
 ### ✔ Test Case Development  
 - Well-structured test cases  
@@ -99,6 +94,6 @@ My strengths include breaking things intentionally, documenting clearly, and adv
 ## 📬 Connect With Me
 
 - **GitHub:** https://github.com/Jasminev71  
-- **LinkedIn:** https://www.linkedin.com/in/jasmine-villarreal/  
+- **LinkedIn:** https://www.linkedin.com/in/jasmine-villarreal-qa/  
 
 ---
